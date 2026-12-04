@@ -1017,9 +1017,10 @@ html, body {
     margin-bottom: 0;
 }
 
-.about-section-body ol {
+.about-section-body ol,
+.about-section-body ul {
     margin: 0;
-    padding-left: 24px;
+    padding-left: 0;
 }
 
 .experience-role,
@@ -1051,6 +1052,7 @@ html, body {
 @media (max-width: 1265px) {
     .about-hero {
         width: 130%;
+        margin-top: -30px;
         margin-left: -15%;
     }
 
@@ -1067,6 +1069,7 @@ html, body {
 @media (max-width: 600px) {
     .about-hero {
         width: 130%;
+        margin-top: -20px;
         margin-left: -15%;
     }
 
