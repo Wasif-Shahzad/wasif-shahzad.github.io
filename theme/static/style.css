@@ -1088,4 +1088,9 @@ html, body {
         font-size: 18px;
         line-height: 28px;
     }
+
+    .about-section-body ol,
+    .about-section-body ul {
+        padding-left: 24px;
+    }
 }
