@@ -45,7 +45,15 @@ PAGINATED_TEMPLATES = {
 
 THEME = 'theme'
 
-DIRECT_TEMPLATES = ['index', 'articles', 'archives', 'tags', 'categories', 'authors']
+DIRECT_TEMPLATES = [
+    'index',
+    'articles',
+    'archives',
+    'tags',
+    'categories',
+    'authors',
+    'about',
+]
 
 
 def random_item(items):
