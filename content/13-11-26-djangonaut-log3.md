@@ -90,3 +90,5 @@ The changes after this were mostly about refactoring the code around the backend
 I hope you enjoyed reading this!
 
 Bye!
+
+> Continue reading to Part 4 [here]({filename}5-12-26-djangonaut-log4.md).

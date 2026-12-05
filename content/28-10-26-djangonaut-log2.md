@@ -73,3 +73,5 @@ The fix was simple that we iterate over the rows, match the `request-id` of the 
 And then I just opened a draft PR and went to sleep.
 
 See you all until the next time!
+
+> Continue reading to Part 3 [here]({filename}13-11-26-djangonaut-log3.md).
