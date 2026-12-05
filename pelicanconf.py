@@ -45,6 +45,10 @@ PAGINATED_TEMPLATES = {
 
 THEME = 'theme'
 
+PLUGINS = [
+    'pelican.plugins.more_categories',
+]
+
 DIRECT_TEMPLATES = [
     'index',
     'articles',

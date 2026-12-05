@@ -101,6 +101,12 @@ ordered-set==4.1.0 \
 pelican==4.12.0 \
     --hash=sha256:3697230f56cfcca9e98d3ac9ac26f655bb20cad807f7eacf156601e241f69ad8 \
     --hash=sha256:3983b5d2dc84c7bdf967154359077a2b78c0bbd2f7dcc55292133a7779609458
+    # via
+    #   blog
+    #   pelican-more-categories
+pelican-more-categories==0.1.0 \
+    --hash=sha256:8d8e424a88f39f4186f9c91587e8e11353fb89054d0cf92a9ef419986386473e \
+    --hash=sha256:fe8440db77e52cba6511228b1a7e8b0b84618e9587a05fc5186f118e6243008a
     # via blog
 pygments==2.19.2 \
     --hash=sha256:636cb2477cec7f8952536970bc533bc43743542f70392ae026374600add5b887 \
